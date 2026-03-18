@@ -331,7 +331,7 @@ Hello Koryo! I would like to make a reservation.
                     className="border-[#8fa460] text-[#8fa460] hover:bg-[#8fa460] hover:text-white"
                   >
                     <a
-                      href="https://maps.google.com/?q=Koryo+Restaurant+Pakistan"
+                      href="https://www.google.com/maps/place/Koryo/@31.4136441,73.1156175,16z/data=!4m6!3m5!1s0x392269d326525731:0xb9cdbe4b8013da19!8m2!3d31.4135546!4d73.1155244!16s%2Fg%2F11yv26t5f7?entry=ttu&g_ep=EgoyMDI2MDMxNS4wIKXMDSoASAFQAw%3D%3D"
                       target="_blank"
                       rel="noopener noreferrer"
                     >
@@ -384,7 +384,7 @@ Hello Koryo! I would like to make a reservation.
                     asChild
                     variant="outline"
                     size="sm"
-                    className="border-white text-white hover:bg-white hover:text-[#8fa460]"
+                    className="border-white bg-transparent text-white hover:bg-white hover:text-koryo"
                   >
                     <a
                       href="https://instagram.com/koryo"
@@ -398,7 +398,7 @@ Hello Koryo! I would like to make a reservation.
                     asChild
                     variant="outline"
                     size="sm"
-                    className="border-white text-white hover:bg-white hover:text-[#8fa460]"
+                    className="border-white bg-transparent text-white hover:bg-white hover:text-koryo"
                   >
                     <a
                       href="https://facebook.com/koryo"

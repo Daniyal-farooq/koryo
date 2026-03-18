@@ -121,11 +121,11 @@ export default function HomePage() {
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Link>
               </Button>
-              <Button 
-                asChild 
-                variant="outline" 
+              <Button
+                asChild
+                variant="outline"
                 size="lg"
-                className="border-white text-white hover:bg-white hover:text-foreground px-8"
+                className="border-white bg-transparent text-white hover:bg-white hover:text-koryo px-8"
               >
                 <Link href="/contact">Reserve a Table</Link>
               </Button>
@@ -356,13 +356,13 @@ export default function HomePage() {
               >
                 <Link href="/contact">Make a Reservation</Link>
               </Button>
-              <Button 
-                asChild 
+              <Button
+                asChild
                 size="lg"
                 variant="outline"
-                className="border-white text-white hover:bg-white hover:text-[#8fa460] px-8"
+                className="border-white bg-transparent text-white hover:bg-white hover:text-koryo px-8"
               >
-                <a 
+                <a
                   href="https://wa.me/923267640000?text=Hello!%20I%20would%20like%20to%20place%20an%20order%20from%20Koryo%20Restaurant."
                   target="_blank"
                   rel="noopener noreferrer"
